@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050608" />
+  <meta name="color-scheme" content="dark" />
+  <title>Rovan Dev — Websites, Apps, Panel Themes &amp; Discord Bots</title>
+  <meta name="description" content="Rovan Dev builds websites, apps, Pterodactyl and Paymenter themes, and Discord bots with sharp design and clean engineering." />
+  <link rel="stylesheet" href="font.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#services">Skip to services</a>
+
+  <header class="nav-shell" id="nav-shell">
+    <div class="nav-bar">
+      <a class="nav-brand" href="#top" aria-label="Rovan Dev home">
+        <img class="nav-logo" src="assets/logo.png" alt="Rovan Dev logo" width="28" height="28" />
+        <span class="nav-wordmark ts-title">Rovan Dev</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <span class="nav-pill" id="nav-pill" aria-hidden="true"></span>
+        <a class="nav-link is-active" href="#top" data-pill-item data-nav="top">Home</a>
+        <div class="nav-dropdown-wrap" id="nav-dd-wrap">
+          <button class="nav-trigger" id="nav-dd-trigger" type="button" data-pill-item data-nav="services" aria-expanded="false" aria-controls="nav-dd-menu">
+            <span>Services</span>
+            <svg class="icon-sm nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+          </button>
+          <div class="nav-dropdown" id="nav-dd-menu" role="menu">
+            <a class="dd-item" href="services/websites.html" role="menuitem">
+              <span class="dd-icon"><svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span>
+              <span class="dd-copy"><strong>Websites</strong><span>Landing pages &amp; storefronts</span></span>
+            </a>
+            <a class="dd-item" href="services/apps.html" role="menuitem">
+              <span class="dd-icon"><svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 17h4"/></svg></span>
+              <span class="dd-copy"><strong>Apps</strong><span>Dashboards &amp; mobile tools</span></span>
+            </a>
+            <a class="dd-item" href="services/themes.html" role="menuitem">
+              <span class="dd-icon"><svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/></svg></span>
+              <span class="dd-copy"><strong>Panel Themes</strong><span>Pterodactyl &amp; Paymenter UI</span></span>
+            </a>
+            <a class="dd-item" href="services/discord-bots.html" role="menuitem">
+              <span class="dd-icon"><svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 13h.01M15 13h.01"/></svg></span>
+              <span class="dd-copy"><strong>Discord Bots</strong><span>Tickets, mod &amp; automation</span></span>
+            </a>
+          </div>
+        </div>
+        <a class="nav-link" href="#quality" data-pill-item data-nav="quality">Quality</a>
+        <a class="nav-link" href="#contact" data-pill-item data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <a class="nav-cta" href="https://discord.com/users/1564242844326170646" target="_blank" rel="noopener noreferrer">Discord</a>
+        <button class="nav-burger" type="button" id="nav-burger" aria-expanded="false" aria-controls="mobile-sheet" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-sheet" id="mobile-sheet" hidden>
+    <div class="sheet-backdrop" id="sheet-backdrop"></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
+      <div class="sheet-head">
+        <div class="nav-brand">
+          <img class="nav-logo" src="assets/logo.png" alt="" width="26" height="26" aria-hidden="true" />
+          <span class="nav-wordmark ts-title">Rovan Dev</span>
+        </div>
+        <button class="sheet-close" type="button" id="sheet-close" aria-label="Close menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+
+      <nav class="sheet-nav" aria-label="Mobile navigation">
+        <a href="#top" style="--d: 40ms"><span>Home</span></a>
+        <button class="sheet-acc-btn" type="button" id="sheet-acc-btn" aria-expanded="false" aria-controls="sheet-acc-panel">
+          <span>Services</span>
+          <svg class="icon-sm nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+        <div class="sheet-acc-panel" id="sheet-acc-panel">
+          <a href="services/websites.html">Websites</a>
+          <a href="services/apps.html">Apps</a>
+          <a href="services/themes.html">Panel Themes</a>
+          <a href="services/discord-bots.html">Discord Bots</a>
+        </div>
+        <a href="#quality" style="--d: 80ms"><span>Quality</span></a>
+        <a href="#contact" style="--d: 120ms"><span>Contact</span></a>
+      </nav>
+
+      <div class="sheet-direct">
+        <a class="sheet-link-card" href="mailto:contact@rovan.dev"><span>Email</span><strong>contact@rovan.dev</strong></a>
+        <a class="sheet-link-card" href="https://discord.com/users/1564242844326170646" target="_blank" rel="noopener noreferrer"><span>Discord</span><strong>@rovandev</strong></a>
+        <a class="sheet-link-card" href="https://github.com/rovandev" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>@rovandev</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-ambient" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-logo-wrap">
+          <img class="hero-logo" src="assets/logo.png" alt="Rovan Dev geometric R mark" width="112" height="112" />
+        </div>
+
+        <h1 class="hero-title ts-title" id="hero-title">
+          <span class="mask-line"><span>ROVAN DEV</span></span>
+          <span class="mask-line hero-title-sub"><span>BUILT SHARP.</span></span>
+        </h1>
+
+        <p class="hero-lead hero-fade">
+          I build fast websites, custom apps, Pterodactyl &amp; Paymenter themes, and Discord bots. Clean design, smooth animations, and reliable code ready for real users.
+        </p>
+
+        <div class="hero-actions hero-fade">
+          <a class="btn-primary" href="#services">Explore services</a>
+          <a class="btn-ghost" href="https://discord.com/users/1564242844326170646" target="_blank" rel="noopener noreferrer">Open Discord</a>
+        </div>
+      </div>
+
+      <div class="ticker" aria-label="Core services">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span>Websites</span><i class="ticker-sep" aria-hidden="true"></i>
+            <span>Custom Apps</span><i class="ticker-sep" aria-hidden="true"></i>
+            <span>Pterodactyl Themes</span><i class="ticker-sep" aria-hidden="true"></i>
+            <span>Paymenter Themes</span><i class="ticker-sep" aria-hidden="true"></i>
+            <span>Discord Bots</span><i class="ticker-sep" aria-hidden="true"></i>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span>Websites</span><i class="ticker-sep"></i>
+            <span>Custom Apps</span><i class="ticker-sep"></i>
+            <span>Pterodactyl Themes</span><i class="ticker-sep"></i>
+            <span>Paymenter Themes</span><i class="ticker-sep"></i>
+            <span>Discord Bots</span><i class="ticker-sep"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Directory — sleek v2 spotlight cards opening dedicated pages -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title ts-title" id="services-heading">What I build</h2>
+          <p class="section-sub">Each service has its own dedicated page with deliverables, quality standards, workflow, and FAQs.</p>
+        </div>
+
+        <div class="services-grid reveal">
+          <a class="service-card spotlight-card" href="services/websites.html">
+            <div class="service-card-top">
+              <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18" /></svg></span>
+              <svg class="icon service-card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
+            </div>
+            <div class="service-card-body">
+              <h3 class="ts-title">Websites</h3>
+              <p>Custom landing pages, storefronts, docs, and responsive web platforms built from scratch.</p>
+            </div>
+            <div class="service-card-foot">
+              <span>Full breakdown</span>
+              <strong>View page</strong>
+            </div>
+          </a>
+
+          <a class="service-card spotlight-card" href="services/apps.html">
+            <div class="service-card-top">
+              <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2" /><path d="M10 17h4" /></svg></span>
+              <svg class="icon service-card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
+            </div>
+            <div class="service-card-body">
+              <h3 class="ts-title">Apps</h3>
+              <p>Fast dashboards, mobile-ready tools, and clean everyday software engineered for clarity.</p>
+            </div>
+            <div class="service-card-foot">
+              <span>Full breakdown</span>
+              <strong>View page</strong>
+            </div>
+          </a>
+
+          <a class="service-card spotlight-card" href="services/themes.html">
+            <div class="service-card-top">
+              <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5" /><rect x="3" y="13" width="18" height="7" rx="1.5" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span>
+              <svg class="icon service-card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
+            </div>
+            <div class="service-card-body">
+              <h3 class="ts-title">Pterodactyl &amp; Paymenter Themes</h3>
+              <p>Carbon Matte hosting panels, streamlined file managers, and matching billing storefronts.</p>
+            </div>
+            <div class="service-card-foot">
+              <span>Full breakdown</span>
+              <strong>View page</strong>
+            </div>
+          </a>
+
+          <a class="service-card spotlight-card" href="services/discord-bots.html">
+            <div class="service-card-top">
+              <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3" /><path d="M12 3v4M9 13h.01M15 13h.01M9 16h6" /></svg></span>
+              <svg class="icon service-card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
+            </div>
+            <div class="service-card-body">
+              <h3 class="ts-title">Discord Bots</h3>
+              <p>Slash-command bots for tickets, moderation, live node status, and automated workflows.</p>
+            </div>
+            <div class="service-card-foot">
+              <span>Full breakdown</span>
+              <strong>View page</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality (v2 meters + 2x2 spotlight pillars) -->
+    <section class="section section-quality" id="quality" aria-labelledby="quality-heading">
+      <div class="container">
+        <div class="quality-layout">
+          <div class="quality-intro reveal">
+            <h2 class="section-title ts-title" id="quality-heading">How the quality holds up</h2>
+            <p class="section-sub">Every website, theme, app, and bot passes the same bar before handoff — speed, clarity on small screens, clean file structure, and visual restraint.</p>
+
+            <div class="quality-meters" id="quality-meters">
+              <div class="meter">
+                <div class="meter-row"><span>Visual hierarchy &amp; spacing</span><span class="meter-value"><small>Sharp</small><strong data-count="96">96%</strong></span></div>
+                <div class="meter-track"><span style="--w: 0.96"></span></div>
+              </div>
+              <div class="meter">
+                <div class="meter-row"><span>Mobile &amp; touch polish</span><span class="meter-value"><small>Native-grade</small><strong data-count="94">94%</strong></span></div>
+                <div class="meter-track"><span style="--w: 0.94"></span></div>
+              </div>
+              <div class="meter">
+                <div class="meter-row"><span>Runtime weight &amp; speed</span><span class="meter-value"><small>Lightweight</small><strong data-count="98">98%</strong></span></div>
+                <div class="meter-track"><span style="--w: 0.98"></span></div>
+              </div>
+              <div class="meter">
+                <div class="meter-row"><span>Code clarity &amp; handoff</span><span class="meter-value"><small>Organized</small><strong data-count="95">95%</strong></span></div>
+                <div class="meter-track"><span style="--w: 0.95"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quality-pillars">
+            <article class="pillar spotlight-card reveal">
+              <div class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 10-12h-7l1-8z" /></svg></div>
+              <h3 class="ts-title">Fast where it counts</h3>
+              <p>Lean scripts, optimized assets, and GPU-friendly animations so every page and panel stays snappy under real load.</p>
+            </article>
+
+            <article class="pillar spotlight-card reveal">
+              <div class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.4 8.2-8 9-4.6-.8-8-4-8-9V7l8-4z" /><path d="M9 12l2 2 4-4" /></svg></div>
+              <h3 class="ts-title">Clean, glare-free UI</h3>
+              <p>Matte surfaces, balanced contrast, and crisp 1.65px icons instead of cluttered widgets, muddy gradients, or hard-to-read neon overlays.</p>
+            </article>
+
+            <article class="pillar spotlight-card reveal">
+              <div class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="14" height="10" rx="1.5" /><rect x="14" y="10" width="7" height="10" rx="1.5" /></svg></div>
+              <h3 class="ts-title">Built for real phones</h3>
+              <p>Proper safe-area insets, no sticky tap hovers, instant active feedback, and readable input sizes so your users never fight the layout on mobile.</p>
+            </article>
+
+            <article class="pillar spotlight-card reveal">
+              <div class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12" /></svg></div>
+              <h3 class="ts-title">Maintainable code</h3>
+              <p>Readable structure, clear tokens, zero spaghetti patches, and concise install notes so updating or scaling later stays painless.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-inner reveal">
+          <h2 class="contact-title ts-title" id="contact-heading">Let’s build something clean.</h2>
+          <p class="contact-sub">No forms. Reach out directly on Discord, email, or GitHub.</p>
+
+          <div class="contact-lines">
+            <div class="contact-row">
+              <span class="contact-kind"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>Email</span>
+              <a class="contact-value ts-title" href="mailto:contact@rovan.dev">contact@rovan.dev</a>
+              <button class="copy-btn" type="button" data-copy="contact@rovan.dev" data-label="Email">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-kind"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm7 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3z" /><path d="M7.5 6.5c2.8-1 6.2-1 9 0 1.8 2.2 2.8 5.2 2.5 9.5-1.5 1.2-3.2 2-5 2.5l-1-2a8 8 0 01-2 0l-1 2c-1.8-.5-3.5-1.3-5-2.5-.3-4.3.7-7.3 2.5-9.5z" /></svg>Discord</span>
+              <a class="contact-value ts-title" href="https://discord.com/users/1564242844326170646" target="_blank" rel="noopener noreferrer">@rovandev</a>
+              <button class="copy-btn" type="button" data-copy="rovandev" data-label="Discord">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-kind"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" /></svg>GitHub</span>
+              <a class="contact-value ts-title" href="https://github.com/rovandev" target="_blank" rel="noopener noreferrer">@rovandev</a>
+              <button class="copy-btn" type="button" data-copy="https://github.com/rovandev" data-label="GitHub">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top"><img class="nav-logo" src="assets/logo.png" alt="" width="24" height="24" aria-hidden="true" /><span>Rovan Dev</span></a>
+      <div class="footer-links">
+        <a href="services/websites.html">Websites</a>
+        <a href="services/apps.html">Apps</a>
+        <a href="services/themes.html">Themes</a>
+        <a href="services/discord-bots.html">Discord Bots</a>
+        <a href="https://github.com/rovandev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:contact@rovan.dev">contact@rovan.dev</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
